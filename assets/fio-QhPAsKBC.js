@@ -1,0 +1,1 @@
+const e=self;e.onmessage=async t=>{let{modulo:n,mem:r,id:i,pilha:a}=t.data,o=(await WebAssembly.instantiate(n,{env:{memory:r}})).exports;o.__stack_pointer.value=a,e.postMessage(`pronto`),setTimeout(()=>o.ajudar(i))};
